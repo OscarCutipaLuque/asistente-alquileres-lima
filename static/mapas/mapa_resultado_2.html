@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_989e1f6268811507ceeb3421a8fc576e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_989e1f6268811507ceeb3421a8fc576e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_989e1f6268811507ceeb3421a8fc576e = L.map(
+                "map_989e1f6268811507ceeb3421a8fc576e",
+                {
+                    center: [-11.991062308186843, -77.04949172682885],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_deb23382a7ea1f377878049a710b85f6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_deb23382a7ea1f377878049a710b85f6.addTo(map_989e1f6268811507ceeb3421a8fc576e);
+        
+    
+            var circle_marker_8f9f9150dc2834ae8032a5dc90e1d5d7 = L.circleMarker(
+                [-12.0317613, -77.0763452],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_989e1f6268811507ceeb3421a8fc576e);
+        
+    
+        var popup_ba732590f437ca909d44332ecae7e2ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_30c3aaf59b277c4e20265e21c83c6358 = $(`<div id="html_30c3aaf59b277c4e20265e21c83c6358" style="width: 100.0%; height: 100.0%;">         <div style="width: 260px; font-family: Arial, sans-serif;">             <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">¡Amplio Departamento en Alquiler en Zona Estratégica!</h4>             <hr style="margin: 5px 0;">             <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1400</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 109.0 m²</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>             <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150773328" target="_blank" style="color: #3498db;">Ver anuncio original en Urbania</a></p>         </div>         </div>`)[0];
+                popup_ba732590f437ca909d44332ecae7e2ba.setContent(html_30c3aaf59b277c4e20265e21c83c6358);
+            
+        
+
+        circle_marker_8f9f9150dc2834ae8032a5dc90e1d5d7.bindPopup(popup_ba732590f437ca909d44332ecae7e2ba)
+        ;
+
+        
+    
+    
+            var circle_marker_a0896be0deff3f07f62d9670fe5b6bef = L.circleMarker(
+                [-11.9341584, -77.0575756],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_989e1f6268811507ceeb3421a8fc576e);
+        
+    
+        var popup_17c722816f1659c2215152c0accb009c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1aaa0757a54f6b9b13e755e855d0aa11 = $(`<div id="html_1aaa0757a54f6b9b13e755e855d0aa11" style="width: 100.0%; height: 100.0%;">         <div style="width: 260px; font-family: Arial, sans-serif;">             <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento Amoblado en Comas</h4>             <hr style="margin: 5px 0;">             <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1600</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 75.0 m²</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Comas</p>             <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-el-retablo-comas-3-dormitorios-150635819" target="_blank" style="color: #3498db;">Ver anuncio original en Urbania</a></p>         </div>         </div>`)[0];
+                popup_17c722816f1659c2215152c0accb009c.setContent(html_1aaa0757a54f6b9b13e755e855d0aa11);
+            
+        
+
+        circle_marker_a0896be0deff3f07f62d9670fe5b6bef.bindPopup(popup_17c722816f1659c2215152c0accb009c)
+        ;
+
+        
+    
+    
+            var circle_marker_2a9952000d0abab982a4508113b91965 = L.circleMarker(
+                [-12.008090132747366, -77.06331470731539],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_989e1f6268811507ceeb3421a8fc576e);
+        
+    
+        var popup_4aabc3a737c4f3fbcf2d9e67d7db9f56 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8acd2e02660e40fad4502b33bc59b5da = $(`<div id="html_8acd2e02660e40fad4502b33bc59b5da" style="width: 100.0%; height: 100.0%;">         <div style="width: 260px; font-family: Arial, sans-serif;">             <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Lindo Departamento de Estreno</h4>             <hr style="margin: 5px 0;">             <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1500</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 72.0 m²</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>             <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150602243" target="_blank" style="color: #3498db;">Ver anuncio original en Urbania</a></p>         </div>         </div>`)[0];
+                popup_4aabc3a737c4f3fbcf2d9e67d7db9f56.setContent(html_8acd2e02660e40fad4502b33bc59b5da);
+            
+        
+
+        circle_marker_2a9952000d0abab982a4508113b91965.bindPopup(popup_4aabc3a737c4f3fbcf2d9e67d7db9f56)
+        ;
+
+        
+    
+    
+            var circle_marker_39753a1ba41ee557a7a3d6e2229f7c3b = L.circleMarker(
+                [-11.9902394, -77.00073139999999],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_989e1f6268811507ceeb3421a8fc576e);
+        
+    
+        var popup_28d34d63ecd5abc8cdea371bc67b0d37 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3c08db4c2c5c7678977c97f592086acf = $(`<div id="html_3c08db4c2c5c7678977c97f592086acf" style="width: 100.0%; height: 100.0%;">         <div style="width: 260px; font-family: Arial, sans-serif;">             <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Amplio Departamento de 120 m&sup2; en San Martín de Porres a S/1300</h4>             <hr style="margin: 5px 0;">             <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1300</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120.0 m²</p>             <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>             <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150019227" target="_blank" style="color: #3498db;">Ver anuncio original en Urbania</a></p>         </div>         </div>`)[0];
+                popup_28d34d63ecd5abc8cdea371bc67b0d37.setContent(html_3c08db4c2c5c7678977c97f592086acf);
+            
+        
+
+        circle_marker_39753a1ba41ee557a7a3d6e2229f7c3b.bindPopup(popup_28d34d63ecd5abc8cdea371bc67b0d37)
+        ;
+
+        
+    
+    
+            var layer_control_564b894abbfc180e4d1d8923f5879327_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_deb23382a7ea1f377878049a710b85f6,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_564b894abbfc180e4d1d8923f5879327 = L.control.layers(
+                layer_control_564b894abbfc180e4d1d8923f5879327_layers.base_layers,
+                layer_control_564b894abbfc180e4d1d8923f5879327_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_989e1f6268811507ceeb3421a8fc576e);
+
+        
+</script>
+</html>

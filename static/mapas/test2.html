@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_65749be4cdbc32ed55f7cabc5f0c0282 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_65749be4cdbc32ed55f7cabc5f0c0282" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_65749be4cdbc32ed55f7cabc5f0c0282 = L.map(
+                "map_65749be4cdbc32ed55f7cabc5f0c0282",
+                {
+                    center: [-11.97890848876799, -77.07518757555299],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b0979ada40828fa754dcf5f4e8e18570 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b0979ada40828fa754dcf5f4e8e18570.addTo(map_65749be4cdbc32ed55f7cabc5f0c0282);
+        
+    
+            var marker_cluster_8c94f22bf18977c51b302a187633918b = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_654cb39b4b06605eb573bb0fa3bf9463 = L.circleMarker(
+                [-11.9790264, -77.090258],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_6cfb08cac1f52e098ff0dea4d8cd1451 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_580e6f5276baae73e01798f89152cb97 = $(`<div id="html_580e6f5276baae73e01798f89152cb97" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Alquiler en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 2,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 125 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-4-dormitorios-150753209" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_6cfb08cac1f52e098ff0dea4d8cd1451.setContent(html_580e6f5276baae73e01798f89152cb97);
+            
+        
+
+        circle_marker_654cb39b4b06605eb573bb0fa3bf9463.bindPopup(popup_6cfb08cac1f52e098ff0dea4d8cd1451)
+        ;
+
+        
+    
+    
+            var circle_marker_c14bdd9836107424af04abce7cd0091c = L.circleMarker(
+                [-11.9861447, -77.06011310000001],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_3430dde1b298e57309d0f76a09d73e56 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d9e588fb266c6a569f522b12f7136899 = $(`<div id="html_d9e588fb266c6a569f522b12f7136899" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento Residencial Ubicado en Zona Estratégica</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 2,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 160 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-naranjal-los-olivos-4-dormitorios-150460697" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_3430dde1b298e57309d0f76a09d73e56.setContent(html_d9e588fb266c6a569f522b12f7136899);
+            
+        
+
+        circle_marker_c14bdd9836107424af04abce7cd0091c.bindPopup(popup_3430dde1b298e57309d0f76a09d73e56)
+        ;
+
+        
+    
+    
+            var circle_marker_4ae076f3e226e51a5be64a857ea7053c = L.circleMarker(
+                [-11.9665285, -77.0805496],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_ae9ee4cdb1e20ac9f64d008dcadb6f77 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a485fbe77143029cc0665f8f6add35b2 = $(`<div id="html_a485fbe77143029cc0665f8f6add35b2" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento - Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,200</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 140 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150034131" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_ae9ee4cdb1e20ac9f64d008dcadb6f77.setContent(html_a485fbe77143029cc0665f8f6add35b2);
+            
+        
+
+        circle_marker_4ae076f3e226e51a5be64a857ea7053c.bindPopup(popup_ae9ee4cdb1e20ac9f64d008dcadb6f77)
+        ;
+
+        
+    
+    
+            var circle_marker_49ac168b0a6f82c1603c19d8b0c8c659 = L.circleMarker(
+                [-11.989673453099998, -77.0799768528],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_0483786b228a8bb3d85b794c4cdcc89b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7f0263f860c85de2029e303e425363c7 = $(`<div id="html_7f0263f860c85de2029e303e425363c7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento en 3er Piso</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-149447174" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_0483786b228a8bb3d85b794c4cdcc89b.setContent(html_7f0263f860c85de2029e303e425363c7);
+            
+        
+
+        circle_marker_49ac168b0a6f82c1603c19d8b0c8c659.bindPopup(popup_0483786b228a8bb3d85b794c4cdcc89b)
+        ;
+
+        
+    
+    
+            var circle_marker_6692934188fb3b3a988979bcab9e6595 = L.circleMarker(
+                [-11.974274821246263, -77.07356522447509],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_aef9142b86767325e2d8a740dcec99e7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6f1231639be364ae413c63df430c2953 = $(`<div id="html_6f1231639be364ae413c63df430c2953" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 70 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-tulipanes-los-olivos-2-dormitorios-63055327" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_aef9142b86767325e2d8a740dcec99e7.setContent(html_6f1231639be364ae413c63df430c2953);
+            
+        
+
+        circle_marker_6692934188fb3b3a988979bcab9e6595.bindPopup(popup_aef9142b86767325e2d8a740dcec99e7)
+        ;
+
+        
+    
+    
+            var circle_marker_ac82aba121128d58d3526d0f0892c068 = L.circleMarker(
+                [-11.9676702, -77.07358789999999],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_dfbf1e6bf02b1e5a7ab3813c2acd119a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4438c7139268b0b8bdc85f0d54dbe03e = $(`<div id="html_4438c7139268b0b8bdc85f0d54dbe03e" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Departamentos en Los Olivos. Villasol</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 65 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-villa-sol-etapa-iv-los-olivos-2-dormitorios-60324226" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_dfbf1e6bf02b1e5a7ab3813c2acd119a.setContent(html_4438c7139268b0b8bdc85f0d54dbe03e);
+            
+        
+
+        circle_marker_ac82aba121128d58d3526d0f0892c068.bindPopup(popup_dfbf1e6bf02b1e5a7ab3813c2acd119a)
+        ;
+
+        
+    
+    
+            var circle_marker_a59bbafa39cea9f957295d27a47507eb = L.circleMarker(
+                [-11.9696848, -77.0693181],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_ff102fe51d22401d8f8d685b70174034 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_708c1ca1eb28478d5cb6d5bf7c0c5670 = $(`<div id="html_708c1ca1eb28478d5cb6d5bf7c0c5670" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Departamento de Estreno en Los Olivos - 80 m&amp;sup2;</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,250</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-villa-del-norte-los-olivos-2-dormitorios-150496975" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_ff102fe51d22401d8f8d685b70174034.setContent(html_708c1ca1eb28478d5cb6d5bf7c0c5670);
+            
+        
+
+        circle_marker_a59bbafa39cea9f957295d27a47507eb.bindPopup(popup_ff102fe51d22401d8f8d685b70174034)
+        ;
+
+        
+    
+    
+            var circle_marker_ea6d7dcd6745e2db23ad7d03eb3be8b5 = L.circleMarker(
+                [-11.9876303, -77.0746793],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_09c84771a3a4a6c6c8435d4066bcffa6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f7f129d608204d0411a351394d117b26 = $(`<div id="html_f7f129d608204d0411a351394d117b26" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 100 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150797327" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_09c84771a3a4a6c6c8435d4066bcffa6.setContent(html_f7f129d608204d0411a351394d117b26);
+            
+        
+
+        circle_marker_ea6d7dcd6745e2db23ad7d03eb3be8b5.bindPopup(popup_09c84771a3a4a6c6c8435d4066bcffa6)
+        ;
+
+        
+    
+    
+            var circle_marker_9f9f32dff848a690d99e6a7d62bdbd76 = L.circleMarker(
+                [-11.9749659, -77.0817478],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_4f4541ac910bb5f95ba60d83d65c0ebc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5758ba5fc385a03e456c49aee575dbac = $(`<div id="html_5758ba5fc385a03e456c49aee575dbac" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Flat de 115 m&amp;sup2; en Alquiler y Venta</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 115 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-149664067" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_4f4541ac910bb5f95ba60d83d65c0ebc.setContent(html_5758ba5fc385a03e456c49aee575dbac);
+            
+        
+
+        circle_marker_9f9f32dff848a690d99e6a7d62bdbd76.bindPopup(popup_4f4541ac910bb5f95ba60d83d65c0ebc)
+        ;
+
+        
+    
+    
+            var circle_marker_60dde9fce973b8bcf56291fcb0806a7c = L.circleMarker(
+                [-11.9721143, -77.0705896],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_77883699e48915e7e1f3b129cebec798 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_861b0ecaed2f8a22aca4b8935e5e2dc0 = $(`<div id="html_861b0ecaed2f8a22aca4b8935e5e2dc0" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Departamento Piso 4 en Av Marañon Cdra 6 Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 85 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150278358" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_77883699e48915e7e1f3b129cebec798.setContent(html_861b0ecaed2f8a22aca4b8935e5e2dc0);
+            
+        
+
+        circle_marker_60dde9fce973b8bcf56291fcb0806a7c.bindPopup(popup_77883699e48915e7e1f3b129cebec798)
+        ;
+
+        
+    
+    
+            var circle_marker_58e7b34059dcd209420575b35c536655 = L.circleMarker(
+                [-11.960049, -77.0761375],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_26b7f4008a5533c5d5c9c03d44aaea49 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c3a451419de9f12fdcfff77213842097 = $(`<div id="html_c3a451419de9f12fdcfff77213842097" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Huandoy</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 62 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-huandoy-los-olivos-2-dormitorios-149906010" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_26b7f4008a5533c5d5c9c03d44aaea49.setContent(html_c3a451419de9f12fdcfff77213842097);
+            
+        
+
+        circle_marker_58e7b34059dcd209420575b35c536655.bindPopup(popup_26b7f4008a5533c5d5c9c03d44aaea49)
+        ;
+
+        
+    
+    
+            var circle_marker_081156b0203cec4947a185b92a800abe = L.circleMarker(
+                [-11.9766634, -77.0843266],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_8a5b8a43af69de718367f763eba2350f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1f87eea398dc930fe01ecf37da24944a = $(`<div id="html_1f87eea398dc930fe01ecf37da24944a" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento en Los Olivos 1er Piso Puerta a Calle Frente Parque</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,200</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 60 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-naranjos-los-olivos-2-dormitorios-150617310" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_8a5b8a43af69de718367f763eba2350f.setContent(html_1f87eea398dc930fe01ecf37da24944a);
+            
+        
+
+        circle_marker_081156b0203cec4947a185b92a800abe.bindPopup(popup_8a5b8a43af69de718367f763eba2350f)
+        ;
+
+        
+    
+    
+            var circle_marker_6f7480c7fe5f1f04da2eff9a6bb97a68 = L.circleMarker(
+                [-11.9496483, -77.0711724],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_a0b8ab09c9d9bc8a68ac195098e01631 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6f66fa3f0ea6ac0d425d31adc9d1ee01 = $(`<div id="html_6f66fa3f0ea6ac0d425d31adc9d1ee01" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Acogedor Departamento en 2do Piso con Vista Al Parque | 74 m&amp;sup2; Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,200</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 74 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150585030" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_a0b8ab09c9d9bc8a68ac195098e01631.setContent(html_6f66fa3f0ea6ac0d425d31adc9d1ee01);
+            
+        
+
+        circle_marker_6f7480c7fe5f1f04da2eff9a6bb97a68.bindPopup(popup_a0b8ab09c9d9bc8a68ac195098e01631)
+        ;
+
+        
+    
+    
+            var circle_marker_10afccfd29459c36cb42730ea56f058d = L.circleMarker(
+                [-11.9669794, -77.070983],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_874bab7ee07f688ba15710a0606798f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cfb43edeca0652f6bbe25becae861f96 = $(`<div id="html_cfb43edeca0652f6bbe25becae861f96" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento de Estreno en 1 Er. Piso en La Mejor Zona de Los Olivos Villa Sol Seguridad</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 75 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-2-dormitorios-149182981" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_874bab7ee07f688ba15710a0606798f5.setContent(html_cfb43edeca0652f6bbe25becae861f96);
+            
+        
+
+        circle_marker_10afccfd29459c36cb42730ea56f058d.bindPopup(popup_874bab7ee07f688ba15710a0606798f5)
+        ;
+
+        
+    
+    
+            var circle_marker_8947c460ae409f316bc6070d34d719f5 = L.circleMarker(
+                [-11.974114856888455, -77.07406219722488],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_78fee7f83ae5525740e156c1afdef4cb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7fa9058166c11539f11a4fadf5b0855a = $(`<div id="html_7fa9058166c11539f11a4fadf5b0855a" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">1er Piso Dpto Alt. Cuadra 53 de Av Las Palmeras, Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 110 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-2-dormitorios-150622820" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_78fee7f83ae5525740e156c1afdef4cb.setContent(html_7fa9058166c11539f11a4fadf5b0855a);
+            
+        
+
+        circle_marker_8947c460ae409f316bc6070d34d719f5.bindPopup(popup_78fee7f83ae5525740e156c1afdef4cb)
+        ;
+
+        
+    
+    
+            var circle_marker_59d27166bbec54d9cef9ab6581470600 = L.circleMarker(
+                [-11.9627987, -77.0726705],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_2d4812db8d04deba051569e5f96e906e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f5148ea84bbe9f06cb1040f40fb26265 = $(`<div id="html_f5148ea84bbe9f06cb1040f40fb26265" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Oficina o Departamento – Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 100 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150555138" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_2d4812db8d04deba051569e5f96e906e.setContent(html_f5148ea84bbe9f06cb1040f40fb26265);
+            
+        
+
+        circle_marker_59d27166bbec54d9cef9ab6581470600.bindPopup(popup_2d4812db8d04deba051569e5f96e906e)
+        ;
+
+        
+    
+    
+            var circle_marker_d572af12741dea8275d3cb151f5eaf4c = L.circleMarker(
+                [-11.95096155194882, -77.0719545989502],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_b7ba4fbf2a8af34a8f40dc7215cb2fb0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b2c37d69b92dc7213f697c1e55b159fd = $(`<div id="html_b2c37d69b92dc7213f697c1e55b159fd" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento Condominio Las Torrres de Los Olivos - Av Alfredo Mendiola</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 75 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-146608924" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_b7ba4fbf2a8af34a8f40dc7215cb2fb0.setContent(html_b2c37d69b92dc7213f697c1e55b159fd);
+            
+        
+
+        circle_marker_d572af12741dea8275d3cb151f5eaf4c.bindPopup(popup_b7ba4fbf2a8af34a8f40dc7215cb2fb0)
+        ;
+
+        
+    
+    
+            var circle_marker_59047505740bbd7b74939dfcc5d26c02 = L.circleMarker(
+                [-11.9557081, -77.075137],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_34a9cc987c38851e4220972ea9482589 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5dcb74b8fc7e4be697e971b2d14b80d4 = $(`<div id="html_5dcb74b8fc7e4be697e971b2d14b80d4" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Amplio Departamento 82 m&amp;sup2; C/ascensor – 3 Dorm. – Los Olivos - 1000 Sol</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 82 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-san-elias-los-olivos-3-dormitorios-150616138" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_34a9cc987c38851e4220972ea9482589.setContent(html_5dcb74b8fc7e4be697e971b2d14b80d4);
+            
+        
+
+        circle_marker_59047505740bbd7b74939dfcc5d26c02.bindPopup(popup_34a9cc987c38851e4220972ea9482589)
+        ;
+
+        
+    
+    
+            var circle_marker_bdf14880a3dffcd83a4a079a98c1fef5 = L.circleMarker(
+                [-11.996458735876764, -77.07978406137694],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_3a36a2d5086c6de4bc03db721cc99d48 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc623dccfe4cadfbf6178b27a6b504c7 = $(`<div id="html_cc623dccfe4cadfbf6178b27a6b504c7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Dpto Bien Ubicado</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,800</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-covida-etapa-ii-los-olivos-3-dormitorios-150563436" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_3a36a2d5086c6de4bc03db721cc99d48.setContent(html_cc623dccfe4cadfbf6178b27a6b504c7);
+            
+        
+
+        circle_marker_bdf14880a3dffcd83a4a079a98c1fef5.bindPopup(popup_3a36a2d5086c6de4bc03db721cc99d48)
+        ;
+
+        
+    
+    
+            var circle_marker_1c37ccbfecd02329a2a7d24eef0d2a8b = L.circleMarker(
+                [-11.985056, -77.0775276],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_4b83b6666e840a27ae035c9eede6c925 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9c8d3405db57c5ec65f7a35b8efb3193 = $(`<div id="html_9c8d3405db57c5ec65f7a35b8efb3193" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler 2 Dorm., 1 Baño, Primer Piso, Alisos con Universitaria</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,190</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-2-dormitorios-150617247" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_4b83b6666e840a27ae035c9eede6c925.setContent(html_9c8d3405db57c5ec65f7a35b8efb3193);
+            
+        
+
+        circle_marker_1c37ccbfecd02329a2a7d24eef0d2a8b.bindPopup(popup_4b83b6666e840a27ae035c9eede6c925)
+        ;
+
+        
+    
+    
+            var circle_marker_27dfe6ee61537045317ceeff8b6a9e03 = L.circleMarker(
+                [-11.9864902, -77.0695399],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_1e893df892e003b56e10c3f90cacb026 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d665eca7f880852525b4e31e76846a73 = $(`<div id="html_d665eca7f880852525b4e31e76846a73" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Segundo Piso</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,600</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 117 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-micaela-bastidas-los-olivos-3-dormitorios-148868921" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_1e893df892e003b56e10c3f90cacb026.setContent(html_d665eca7f880852525b4e31e76846a73);
+            
+        
+
+        circle_marker_27dfe6ee61537045317ceeff8b6a9e03.bindPopup(popup_1e893df892e003b56e10c3f90cacb026)
+        ;
+
+        
+    
+    
+            var circle_marker_2e639919c252bbe671298f4201495737 = L.circleMarker(
+                [-12.008090132747366, -77.06331470731539],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_4992458221403473a1e99236c6446d74 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_909b11b13e101da40bb75a978b3b61e1 = $(`<div id="html_909b11b13e101da40bb75a978b3b61e1" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Lindo Departamento de Estreno</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 72 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150602243" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_4992458221403473a1e99236c6446d74.setContent(html_909b11b13e101da40bb75a978b3b61e1);
+            
+        
+
+        circle_marker_2e639919c252bbe671298f4201495737.bindPopup(popup_4992458221403473a1e99236c6446d74)
+        ;
+
+        
+    
+    
+            var circle_marker_e54957ce705f70b804f0ddaa24f0ecdc = L.circleMarker(
+                [-11.9959759, -77.0779933],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_a9a98fceb7d98701e62d13d7379e4316 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b05ceb8c573c181c66a4633d4c0c8b12 = $(`<div id="html_b05ceb8c573c181c66a4633d4c0c8b12" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Departamento 3 Dorm., 3baños, 119 m&amp;sup2; Urb. Covida</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 118 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150621968" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_a9a98fceb7d98701e62d13d7379e4316.setContent(html_b05ceb8c573c181c66a4633d4c0c8b12);
+            
+        
+
+        circle_marker_e54957ce705f70b804f0ddaa24f0ecdc.bindPopup(popup_a9a98fceb7d98701e62d13d7379e4316)
+        ;
+
+        
+    
+    
+            var circle_marker_a44e4b3f174e29df028239d74b659252 = L.circleMarker(
+                [-12.0073238, -77.0803205],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_af04b8e22fca647924f5280b81be577a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_71947916b6f397f28c924485c88a85e7 = $(`<div id="html_71947916b6f397f28c924485c88a85e7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Departamentos Los Olivos Centrico de 3, y 2 Dorm.</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 85 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-65808443" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_af04b8e22fca647924f5280b81be577a.setContent(html_71947916b6f397f28c924485c88a85e7);
+            
+        
+
+        circle_marker_a44e4b3f174e29df028239d74b659252.bindPopup(popup_af04b8e22fca647924f5280b81be577a)
+        ;
+
+        
+    
+    
+            var circle_marker_0df3ae96640acd68381cd6a9ab357612 = L.circleMarker(
+                [-11.9560753, -77.0740786],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_fc2e51cd070a709f0c857024db4d45f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_824f7be5735b8e4bbeef84865c458a27 = $(`<div id="html_824f7be5735b8e4bbeef84865c458a27" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler 3 Dorm., 2 Baños, Segundo Piso, Bulgaria</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,390</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150660493" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_fc2e51cd070a709f0c857024db4d45f5.setContent(html_824f7be5735b8e4bbeef84865c458a27);
+            
+        
+
+        circle_marker_0df3ae96640acd68381cd6a9ab357612.bindPopup(popup_fc2e51cd070a709f0c857024db4d45f5)
+        ;
+
+        
+    
+    
+            var circle_marker_1f6cbf049b803529870cdb936fe3e48a = L.circleMarker(
+                [-11.9948781, -77.0739708],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_711828948ed7d9970b891b0192467fde = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2881551c7980aea8949483bf2beeca4 = $(`<div id="html_c2881551c7980aea8949483bf2beeca4" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Dpto. de Estreno Cerca Al Municipio de Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 333,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 79 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/veclapin-venta-de-departamento-en-mercurio-los-olivos-3-dormitorios-149391841" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_711828948ed7d9970b891b0192467fde.setContent(html_c2881551c7980aea8949483bf2beeca4);
+            
+        
+
+        circle_marker_1f6cbf049b803529870cdb936fe3e48a.bindPopup(popup_711828948ed7d9970b891b0192467fde)
+        ;
+
+        
+    
+    
+            var circle_marker_ca1f15acc02daac710a8708590361020 = L.circleMarker(
+                [-11.9560753, -77.0740786],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_fd36a67daf71eecc0c1630f4062a7b1f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60fbf1a5c5cd78794c7c96d1a397118a = $(`<div id="html_60fbf1a5c5cd78794c7c96d1a397118a" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en Los Olivos – Calle Bulgaria</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,700</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 93 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-2-dormitorios-150578241" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_fd36a67daf71eecc0c1630f4062a7b1f.setContent(html_60fbf1a5c5cd78794c7c96d1a397118a);
+            
+        
+
+        circle_marker_ca1f15acc02daac710a8708590361020.bindPopup(popup_fd36a67daf71eecc0c1630f4062a7b1f)
+        ;
+
+        
+    
+    
+            var circle_marker_43305491763f569269017ba088eb85a9 = L.circleMarker(
+                [-11.9804055, -77.0707079],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_4f8e60a1be6a55773db39c9dd59dfc84 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a9d9bb37d1aab4fe96d5af00eeccf7ad = $(`<div id="html_a9d9bb37d1aab4fe96d5af00eeccf7ad" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,600</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 115 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-el-parque-naranjal-los-olivos-4-dormitorios-150753255" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_4f8e60a1be6a55773db39c9dd59dfc84.setContent(html_a9d9bb37d1aab4fe96d5af00eeccf7ad);
+            
+        
+
+        circle_marker_43305491763f569269017ba088eb85a9.bindPopup(popup_4f8e60a1be6a55773db39c9dd59dfc84)
+        ;
+
+        
+    
+    
+            var circle_marker_632f116c4d7a6c6c691f264b5c7c1dc7 = L.circleMarker(
+                [-12.015436, -77.08088],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_6d24aee07f3c3dba5617a5714332c0c4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a28f75ff29d25646374fdaffbeffdaba = $(`<div id="html_a28f75ff29d25646374fdaffbeffdaba" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150689956" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_6d24aee07f3c3dba5617a5714332c0c4.setContent(html_a28f75ff29d25646374fdaffbeffdaba);
+            
+        
+
+        circle_marker_632f116c4d7a6c6c691f264b5c7c1dc7.bindPopup(popup_6d24aee07f3c3dba5617a5714332c0c4)
+        ;
+
+        
+    
+    
+            var circle_marker_7691b923ce8be25264b32add54ee0472 = L.circleMarker(
+                [-12.0023708, -77.0825267],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_a511fdd45b0e479e01d1287e0d976955 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f3fc71625995bfb47e029df57cf1d878 = $(`<div id="html_f3fc71625995bfb47e029df57cf1d878" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 850</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 65 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-2-dormitorios-150784554" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_a511fdd45b0e479e01d1287e0d976955.setContent(html_f3fc71625995bfb47e029df57cf1d878);
+            
+        
+
+        circle_marker_7691b923ce8be25264b32add54ee0472.bindPopup(popup_a511fdd45b0e479e01d1287e0d976955)
+        ;
+
+        
+    
+    
+            var circle_marker_a42ae544f32bc303a70adeff98c785e2 = L.circleMarker(
+                [-11.9968907, -77.0752629],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_8c94f22bf18977c51b302a187633918b);
+        
+    
+        var popup_5b5eb23f6c8b21c8137fab29cf9743f8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87d16597ec6c5fa95398c437da1f8053 = $(`<div id="html_87d16597ec6c5fa95398c437da1f8053" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Alquiler en Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,450</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 100 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> Los Olivos</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-olivos-lima-3-dormitorios-150749345" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_5b5eb23f6c8b21c8137fab29cf9743f8.setContent(html_87d16597ec6c5fa95398c437da1f8053);
+            
+        
+
+        circle_marker_a42ae544f32bc303a70adeff98c785e2.bindPopup(popup_5b5eb23f6c8b21c8137fab29cf9743f8)
+        ;
+
+        
+    
+    
+            marker_cluster_8c94f22bf18977c51b302a187633918b.addTo(map_65749be4cdbc32ed55f7cabc5f0c0282);
+        
+    
+            var layer_control_3425455e8fef804495c6f1f817ecaf4a_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_b0979ada40828fa754dcf5f4e8e18570,
+                },
+                overlays :  {
+                    "Departamentos" : marker_cluster_8c94f22bf18977c51b302a187633918b,
+                },
+            };
+            let layer_control_3425455e8fef804495c6f1f817ecaf4a = L.control.layers(
+                layer_control_3425455e8fef804495c6f1f817ecaf4a_layers.base_layers,
+                layer_control_3425455e8fef804495c6f1f817ecaf4a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_65749be4cdbc32ed55f7cabc5f0c0282);
+
+        
+    
+            map_65749be4cdbc32ed55f7cabc5f0c0282.fitBounds(
+                [[-12.015436, -77.090258], [-11.9496483, -77.06011310000001]],
+                {"maxZoom": 16, "padding": [30, 30]}
+            );
+        
+</script>
+</html>

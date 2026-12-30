@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visor de Alquileres · Lima Norte</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+
+  <div class="badge">
+    <span class="badge-dot"></span>
+    Visor de Alquileres — Lima Norte
+  </div>
+
+  <iframe id="mapa-frame" src="/mapas/base.html" title="Mapa de alquileres"></iframe>
+
+  <aside id="chat-panel">
+    <header class="chat-header">
+      <div class="chat-header-top">
+        <h1>Consulta espacial</h1>
+        <button type="button" id="reset-btn" class="reset-btn" title="Limpiar conversación y filtros">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 3-6.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M3 4v5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Reiniciar
+        </button>
+      </div>
+      <p>Pregunta por avenida, distancia, precio, área (m²) o distrito. El modelo local interpreta tu pedido y filtra el mapa.</p>
+    </header>
+
+    <div id="filters-bar" class="filters-bar" aria-label="Filtros activos" hidden></div>
+
+    <div id="chat-log" aria-live="polite"></div>
+
+    <form id="chat-form">
+      <input
+        id="chat-input"
+        type="text"
+        autocomplete="off"
+        placeholder="Ej: hasta S/ 1500, más de 60 m², en Los Olivos"
+      />
+      <button type="submit" id="send-btn" aria-label="Enviar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path d="M4 12L20 4L13 20L11 13L4 12Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </form>
+  </aside>
+
+  <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

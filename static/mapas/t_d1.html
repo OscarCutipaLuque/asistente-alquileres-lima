@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9443c8509946d82b787f9f4d208b4609 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9443c8509946d82b787f9f4d208b4609" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9443c8509946d82b787f9f4d208b4609 = L.map(
+                "map_9443c8509946d82b787f9f4d208b4609",
+                {
+                    center: [-11.984744421959123, -77.08688595205912],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_12b33597466f057b4ec7304e6785a1c6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_12b33597466f057b4ec7304e6785a1c6.addTo(map_9443c8509946d82b787f9f4d208b4609);
+        
+    
+            var marker_cluster_0a783b2ba9ef0811a37fb527d214792a = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_43fcbc3a0cbb0669fe2714358c114817 = L.circleMarker(
+                [-11.986441225857082, -77.08410805026246],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_04b6784112ca83abfe8543a46d3a275d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_55a04d4266c1b1217d2e77a557dce447 = $(`<div id="html_55a04d4266c1b1217d2e77a557dce447" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Amplio Departamento en San Martín de Porres Limite Los Olivos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 70 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150674327" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_04b6784112ca83abfe8543a46d3a275d.setContent(html_55a04d4266c1b1217d2e77a557dce447);
+            
+        
+
+        circle_marker_43fcbc3a0cbb0669fe2714358c114817.bindPopup(popup_04b6784112ca83abfe8543a46d3a275d)
+        ;
+
+        
+    
+    
+            var circle_marker_0201da58c23f0c29db2d47904ec3dc87 = L.circleMarker(
+                [-12.0317613, -77.0763452],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_fe97d1081466ed8b735b71938c829bbc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7da09d2de35dc3d7d878450124b56125 = $(`<div id="html_7da09d2de35dc3d7d878450124b56125" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">¡Amplio Departamento en Alquiler en Zona Estratégica!</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 109 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150773328" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_fe97d1081466ed8b735b71938c829bbc.setContent(html_7da09d2de35dc3d7d878450124b56125);
+            
+        
+
+        circle_marker_0201da58c23f0c29db2d47904ec3dc87.bindPopup(popup_fe97d1081466ed8b735b71938c829bbc)
+        ;
+
+        
+    
+    
+            var circle_marker_2b279ecaf39376d99c9047bc14c6df09 = L.circleMarker(
+                [-11.4965921, -77.2090579],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_9b1e408275803e17b17d546a9629b086 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3f5cd14791309338d0550d4b97a3e9d7 = $(`<div id="html_3f5cd14791309338d0550d4b97a3e9d7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento con Excelente Luz Natural en San Martin de Porres - Palao</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 69 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-palao-san-martin-de-porres-3-dormitorios-150719374" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_9b1e408275803e17b17d546a9629b086.setContent(html_3f5cd14791309338d0550d4b97a3e9d7);
+            
+        
+
+        circle_marker_2b279ecaf39376d99c9047bc14c6df09.bindPopup(popup_9b1e408275803e17b17d546a9629b086)
+        ;
+
+        
+    
+    
+            var circle_marker_a97720d0587c3820fd418cfce2e60368 = L.circleMarker(
+                [-11.9848694, -77.0856195],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_e44d3204f246a12d7bf13b6e2430a790 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e5f34bf333bb3200428262a2b8cc841 = $(`<div id="html_0e5f34bf333bb3200428262a2b8cc841" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquila Tu Nuevo Hogar en Segundo Piso en San Martin de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,150</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 126 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150449981" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_e44d3204f246a12d7bf13b6e2430a790.setContent(html_0e5f34bf333bb3200428262a2b8cc841);
+            
+        
+
+        circle_marker_a97720d0587c3820fd418cfce2e60368.bindPopup(popup_e44d3204f246a12d7bf13b6e2430a790)
+        ;
+
+        
+    
+    
+            var circle_marker_938415925f03b38e3eefdcabca02efe4 = L.circleMarker(
+                [-11.9920529, -77.0897657],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_c1b55be701e4ea686898c91b7070479c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_76d794174e11361c765146181276464a = $(`<div id="html_76d794174e11361c765146181276464a" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Amplio Departamento de Estreno | 4 Dorm. | Segundo Piso | Frente a Parque</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,950</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 180 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-san-francisco-de-cayran-san-martin-de-porres-4-dormitorios-150692131" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_c1b55be701e4ea686898c91b7070479c.setContent(html_76d794174e11361c765146181276464a);
+            
+        
+
+        circle_marker_938415925f03b38e3eefdcabca02efe4.bindPopup(popup_c1b55be701e4ea686898c91b7070479c)
+        ;
+
+        
+    
+    
+            var circle_marker_fa42aab28435cabfee17c3daca470b1c = L.circleMarker(
+                [-12.010048199999998, -77.081344],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_1dde2c5b22e994ea60dbfac5c3cffd7d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_489b9654a1baa328477ca8ef9f494f33 = $(`<div id="html_489b9654a1baa328477ca8ef9f494f33" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Departamento Para Oficina - Smp</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 2,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 117 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-149512113" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_1dde2c5b22e994ea60dbfac5c3cffd7d.setContent(html_489b9654a1baa328477ca8ef9f494f33);
+            
+        
+
+        circle_marker_fa42aab28435cabfee17c3daca470b1c.bindPopup(popup_1dde2c5b22e994ea60dbfac5c3cffd7d)
+        ;
+
+        
+    
+    
+            var circle_marker_6f8069780b193e3a143c96471dd75ecb = L.circleMarker(
+                [-12.0313621476, -77.0605771359],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_a1d629a2e4ef1204d001e7fed2ab8c1e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_413c55a9f1b6bdca9e42f41a22415f31 = $(`<div id="html_413c55a9f1b6bdca9e42f41a22415f31" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Palao</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 67 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-palao-san-martin-de-porres-3-dormitorios-150728456" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_a1d629a2e4ef1204d001e7fed2ab8c1e.setContent(html_413c55a9f1b6bdca9e42f41a22415f31);
+            
+        
+
+        circle_marker_6f8069780b193e3a143c96471dd75ecb.bindPopup(popup_a1d629a2e4ef1204d001e7fed2ab8c1e)
+        ;
+
+        
+    
+    
+            var circle_marker_e1711026e14e1f384c2bff17f4d13521 = L.circleMarker(
+                [-11.9989767482, -77.1065674531],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_9685ab322211d0aa8ad55ba6b907b47b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a2937204a6d064b03001f78b03a1cf88 = $(`<div id="html_a2937204a6d064b03001f78b03a1cf88" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento Flat – San Martín de Porres 45 m&amp;sup2;</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 45 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-148610773" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_9685ab322211d0aa8ad55ba6b907b47b.setContent(html_a2937204a6d064b03001f78b03a1cf88);
+            
+        
+
+        circle_marker_e1711026e14e1f384c2bff17f4d13521.bindPopup(popup_9685ab322211d0aa8ad55ba6b907b47b)
+        ;
+
+        
+    
+    
+            var circle_marker_c8d449420643c75c1e6a204a1260a499 = L.circleMarker(
+                [-11.975795032, -77.091211854],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_ec938731a7bb1e2b8267c35f71ecf7e6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1fd38d61f2ce7e5409d4052610c84cc7 = $(`<div id="html_1fd38d61f2ce7e5409d4052610c84cc7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en San Martín de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 60 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-149958148" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_ec938731a7bb1e2b8267c35f71ecf7e6.setContent(html_1fd38d61f2ce7e5409d4052610c84cc7);
+            
+        
+
+        circle_marker_c8d449420643c75c1e6a204a1260a499.bindPopup(popup_ec938731a7bb1e2b8267c35f71ecf7e6)
+        ;
+
+        
+    
+    
+            var circle_marker_a9ff3f51b395224ce701d3028f51cb26 = L.circleMarker(
+                [-11.9712629, -77.0959793],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_60c49c030de86179d2abb3f59da40404 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cc9bb9ee49c0ccd0cda78b72ef49eb0d = $(`<div id="html_cc9bb9ee49c0ccd0cda78b72ef49eb0d" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Amplio Departamento en Alquiler – 140 m&amp;sup2; ¡Vive Frente Al Parque en San Martín de Porres!</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,200</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 113 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-5-a-mas-dormitorios-150712419" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_60c49c030de86179d2abb3f59da40404.setContent(html_cc9bb9ee49c0ccd0cda78b72ef49eb0d);
+            
+        
+
+        circle_marker_a9ff3f51b395224ce701d3028f51cb26.bindPopup(popup_60c49c030de86179d2abb3f59da40404)
+        ;
+
+        
+    
+    
+            var circle_marker_f5256c6c7d2d6d84fa1ff24494544c0a = L.circleMarker(
+                [-11.9655560428, -77.1044830875],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_34094f2b28424bb07d96268fa0449736 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7ca89a97dd7084a45e29f1a072d22d84 = $(`<div id="html_7ca89a97dd7084a45e29f1a072d22d84" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Duplex</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,600</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-5-a-mas-dormitorios-147189152" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_34094f2b28424bb07d96268fa0449736.setContent(html_7ca89a97dd7084a45e29f1a072d22d84);
+            
+        
+
+        circle_marker_f5256c6c7d2d6d84fa1ff24494544c0a.bindPopup(popup_34094f2b28424bb07d96268fa0449736)
+        ;
+
+        
+    
+    
+            var circle_marker_4cd71cdd88e09ff8b801b8a5080871e7 = L.circleMarker(
+                [-12.0167659, -77.0553119],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_d448e2e53c600c445d90b63b42cec450 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8b118f1f51cd994e556746e1d3586b2f = $(`<div id="html_8b118f1f51cd994e556746e1d3586b2f" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en San Martin de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-1-dormitorio-150164476" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_d448e2e53c600c445d90b63b42cec450.setContent(html_8b118f1f51cd994e556746e1d3586b2f);
+            
+        
+
+        circle_marker_4cd71cdd88e09ff8b801b8a5080871e7.bindPopup(popup_d448e2e53c600c445d90b63b42cec450)
+        ;
+
+        
+    
+    
+            var circle_marker_31e83e515b7685adddd2f91d910bec9f = L.circleMarker(
+                [-12.0009753, -77.0910062],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_93f2b5e062e8d6395b27a9b76457fb51 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a91798fc88483488896dfef75ab01c6 = $(`<div id="html_3a91798fc88483488896dfef75ab01c6" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en San Martin de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,200</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150702402" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_93f2b5e062e8d6395b27a9b76457fb51.setContent(html_3a91798fc88483488896dfef75ab01c6);
+            
+        
+
+        circle_marker_31e83e515b7685adddd2f91d910bec9f.bindPopup(popup_93f2b5e062e8d6395b27a9b76457fb51)
+        ;
+
+        
+    
+    
+            var circle_marker_dbc266fd88c5dd245e5cbb03feea6518 = L.circleMarker(
+                [-11.9409829265, -77.0864459916],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_b779c63e8cd5d72b0b2a049263d5fc2e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_71c021eeaa8c72a25a02976f29e90f8b = $(`<div id="html_71c021eeaa8c72a25a02976f29e90f8b" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento de 120 m&amp;sup2; en San Diego</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,100</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-149221855" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_b779c63e8cd5d72b0b2a049263d5fc2e.setContent(html_71c021eeaa8c72a25a02976f29e90f8b);
+            
+        
+
+        circle_marker_dbc266fd88c5dd245e5cbb03feea6518.bindPopup(popup_b779c63e8cd5d72b0b2a049263d5fc2e)
+        ;
+
+        
+    
+    
+            var circle_marker_ba6bb0aa9ff533155eb4ec3c2f64d871 = L.circleMarker(
+                [-11.977729, -77.0928002],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_6f6280e81e1989167fcc3dc2d427ac2c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6d452def0fcbdba415eb9e59affd9ed8 = $(`<div id="html_6d452def0fcbdba415eb9e59affd9ed8" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Dpto 2do Piso en Av Canta Callao con Av Los Alisos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 850</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150389867" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_6f6280e81e1989167fcc3dc2d427ac2c.setContent(html_6d452def0fcbdba415eb9e59affd9ed8);
+            
+        
+
+        circle_marker_ba6bb0aa9ff533155eb4ec3c2f64d871.bindPopup(popup_6f6280e81e1989167fcc3dc2d427ac2c)
+        ;
+
+        
+    
+    
+            var circle_marker_8fd0e091d4c4241f2c81abddeea384ed = L.circleMarker(
+                [-12.0181684, -77.0800894],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_1be62548ef7892342b029558640f9407 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4fb6dd827c758de06a4641e19fa20625 = $(`<div id="html_4fb6dd827c758de06a4641e19fa20625" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en San Martín de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,100</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 78 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150088079" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_1be62548ef7892342b029558640f9407.setContent(html_4fb6dd827c758de06a4641e19fa20625);
+            
+        
+
+        circle_marker_8fd0e091d4c4241f2c81abddeea384ed.bindPopup(popup_1be62548ef7892342b029558640f9407)
+        ;
+
+        
+    
+    
+            var circle_marker_f01b92b4eb0349903e83dc7b10d2d799 = L.circleMarker(
+                [-11.9970248, -77.1087839],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_ba503841e58154e7f92d17568eb3c7f6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f4c36e62aa3a21f20281dc362e38a572 = $(`<div id="html_f4c36e62aa3a21f20281dc362e38a572" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Av Pacasmayo</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 75 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-los-robles-de-santa-rosa-san-martin-de-porres-3-dormitorios-142626099" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_ba503841e58154e7f92d17568eb3c7f6.setContent(html_f4c36e62aa3a21f20281dc362e38a572);
+            
+        
+
+        circle_marker_f01b92b4eb0349903e83dc7b10d2d799.bindPopup(popup_ba503841e58154e7f92d17568eb3c7f6)
+        ;
+
+        
+    
+    
+            var circle_marker_ff5e8dbbe5cd8f9e7f830426e14f327f = L.circleMarker(
+                [-11.9823555, -77.0880477],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_a22436cb383c3d82e3f574c604f7e4fc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60543331c9b358a4099a84e40b40093b = $(`<div id="html_60543331c9b358a4099a84e40b40093b" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento - Rosario del Norte</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 3,850</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 85 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-rosario-del-norte-san-martin-de-porres-2-dormitorios-148831693" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_a22436cb383c3d82e3f574c604f7e4fc.setContent(html_60543331c9b358a4099a84e40b40093b);
+            
+        
+
+        circle_marker_ff5e8dbbe5cd8f9e7f830426e14f327f.bindPopup(popup_a22436cb383c3d82e3f574c604f7e4fc)
+        ;
+
+        
+    
+    
+            var circle_marker_3d15cbf2ee6073d728e706d754e2d7b8 = L.circleMarker(
+                [-11.9970248, -77.1087839],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_8e91443d3c33e64cd6f73c6175cdaaf4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8239eee3971bb1f558f1d2b1173595f7 = $(`<div id="html_8239eee3971bb1f558f1d2b1173595f7" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento en Alquiler en Smp Cerca a Av Pacasmayo</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 900</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 75 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-149800884" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_8e91443d3c33e64cd6f73c6175cdaaf4.setContent(html_8239eee3971bb1f558f1d2b1173595f7);
+            
+        
+
+        circle_marker_3d15cbf2ee6073d728e706d754e2d7b8.bindPopup(popup_8e91443d3c33e64cd6f73c6175cdaaf4)
+        ;
+
+        
+    
+    
+            var circle_marker_659f7ed6d2c38de09725b460adc8d9b8 = L.circleMarker(
+                [-12.0162279, -77.0847445],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_7bde00bb69189ea3ae66d232789aa3de = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40ce1b58bb177efba27ec7d36f447e8e = $(`<div id="html_40ce1b58bb177efba27ec7d36f447e8e" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Hermoso Departamento en Alquiler en Universitaria con Tomas Valle</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 60 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150506089" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_7bde00bb69189ea3ae66d232789aa3de.setContent(html_40ce1b58bb177efba27ec7d36f447e8e);
+            
+        
+
+        circle_marker_659f7ed6d2c38de09725b460adc8d9b8.bindPopup(popup_7bde00bb69189ea3ae66d232789aa3de)
+        ;
+
+        
+    
+    
+            var circle_marker_d95c352a1f45e2ccf9b3fc08c455bcba = L.circleMarker(
+                [-11.9928545566, -77.0939380925],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_589d3ec6c898fdf4729825ba125f0065 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40388c5645474c14dc8e311cb1424fc3 = $(`<div id="html_40388c5645474c14dc8e311cb1424fc3" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Mini - Departamento San Martin de Porres (Montecarlo 1)</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 650</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 35 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-1-dormitorio-150699430" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_589d3ec6c898fdf4729825ba125f0065.setContent(html_40388c5645474c14dc8e311cb1424fc3);
+            
+        
+
+        circle_marker_d95c352a1f45e2ccf9b3fc08c455bcba.bindPopup(popup_589d3ec6c898fdf4729825ba125f0065)
+        ;
+
+        
+    
+    
+            var circle_marker_87d17cd7795abcd7c5d6e1bbef1c6725 = L.circleMarker(
+                [-12.0343059, -77.0883068],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_10da568d0b6aaa6de4329aa0dca56826 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d9fc4e52f862febb0cd35c437714e3b2 = $(`<div id="html_d9fc4e52f862febb0cd35c437714e3b2" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento Cerca a La Av Universitaria y Av Perú - Smp</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,100</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 70 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150576320" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_10da568d0b6aaa6de4329aa0dca56826.setContent(html_d9fc4e52f862febb0cd35c437714e3b2);
+            
+        
+
+        circle_marker_87d17cd7795abcd7c5d6e1bbef1c6725.bindPopup(popup_10da568d0b6aaa6de4329aa0dca56826)
+        ;
+
+        
+    
+    
+            var circle_marker_4c73ebb5e9e8f3a622846545686505d3 = L.circleMarker(
+                [-11.9747381199, -77.0961735909],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_605a0f0a091bb6f2a3d98ed2fa598c52 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60e6ef975f590d659c9c5dfc53155a85 = $(`<div id="html_60e6ef975f590d659c9c5dfc53155a85" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento Flat – San Martín de Porres 80 m&amp;sup2;</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 950</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-148656824" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_605a0f0a091bb6f2a3d98ed2fa598c52.setContent(html_60e6ef975f590d659c9c5dfc53155a85);
+            
+        
+
+        circle_marker_4c73ebb5e9e8f3a622846545686505d3.bindPopup(popup_605a0f0a091bb6f2a3d98ed2fa598c52)
+        ;
+
+        
+    
+    
+            var circle_marker_11dde7697c0073d9068521458e013aad = L.circleMarker(
+                [-12.0260739, -77.0801419],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_47f1d21e69b6fe27817769bc63019657 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1bc5241932fbd7c1e03e650e89d9e039 = $(`<div id="html_1bc5241932fbd7c1e03e650e89d9e039" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Sms Departamento Local Oficina</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 2,000</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 117 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-149512577" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_47f1d21e69b6fe27817769bc63019657.setContent(html_1bc5241932fbd7c1e03e650e89d9e039);
+            
+        
+
+        circle_marker_11dde7697c0073d9068521458e013aad.bindPopup(popup_47f1d21e69b6fe27817769bc63019657)
+        ;
+
+        
+    
+    
+            var circle_marker_c88b811ebdae489f720ef9f2a5eda99f = L.circleMarker(
+                [-11.9823555, -77.0880477],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_054da76bc78ce46bca6a32e91037b56e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c7bb1bde5b34431dfe3a3447e521962c = $(`<div id="html_c7bb1bde5b34431dfe3a3447e521962c" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Departamento - Rosario del Norte</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 3,850</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 87 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-rosario-del-norte-san-martin-de-porres-2-dormitorios-148831691" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_054da76bc78ce46bca6a32e91037b56e.setContent(html_c7bb1bde5b34431dfe3a3447e521962c);
+            
+        
+
+        circle_marker_c88b811ebdae489f720ef9f2a5eda99f.bindPopup(popup_054da76bc78ce46bca6a32e91037b56e)
+        ;
+
+        
+    
+    
+            var circle_marker_247cc1368043b054c516f226c1af2c53 = L.circleMarker(
+                [-11.977729, -77.0928002],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_005d5facb72e30e7d8e24a22dadc5591 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9c22f307817431d517f6924713ca02ce = $(`<div id="html_9c22f307817431d517f6924713ca02ce" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Dpto en Av Canta Callao con Av Los Alisos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 750</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 70 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-1-dormitorio-150389588" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_005d5facb72e30e7d8e24a22dadc5591.setContent(html_9c22f307817431d517f6924713ca02ce);
+            
+        
+
+        circle_marker_247cc1368043b054c516f226c1af2c53.bindPopup(popup_005d5facb72e30e7d8e24a22dadc5591)
+        ;
+
+        
+    
+    
+            var circle_marker_b919eb67c516b0d8fdb9f12bbdf50a60 = L.circleMarker(
+                [-12.0148407, -77.0537832],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_489750a03e720abb3650bf52b94e6636 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d0bf93b5131b003baa62ea36b70a464 = $(`<div id="html_2d0bf93b5131b003baa62ea36b70a464" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Cuarto Para Estudiante a S/700</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 700</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclappa-alquiler-de-departamento-en-palao-san-martin-de-porres-3-dormitorios-150464385" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_489750a03e720abb3650bf52b94e6636.setContent(html_2d0bf93b5131b003baa62ea36b70a464);
+            
+        
+
+        circle_marker_b919eb67c516b0d8fdb9f12bbdf50a60.bindPopup(popup_489750a03e720abb3650bf52b94e6636)
+        ;
+
+        
+    
+    
+            var circle_marker_9bc700a2c611a77b3a239a2cc6b83c36 = L.circleMarker(
+                [-11.9894747, -77.0926934],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_7ec5ac71623e41b53b459be9a5037b4b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b592a032fe0f3966d40ac85f71875e9d = $(`<div id="html_b592a032fe0f3966d40ac85f71875e9d" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler 3 Dorm., 2 Baños, Segundo Piso Sin Cochera</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,199</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 60 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150480496" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_7ec5ac71623e41b53b459be9a5037b4b.setContent(html_b592a032fe0f3966d40ac85f71875e9d);
+            
+        
+
+        circle_marker_9bc700a2c611a77b3a239a2cc6b83c36.bindPopup(popup_7ec5ac71623e41b53b459be9a5037b4b)
+        ;
+
+        
+    
+    
+            var circle_marker_cc7800a3d13b5365b9e703f6b21e39ce = L.circleMarker(
+                [-12.0233809, -77.0536896],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_82f02d218e9cc42d1c81b8c26278f051 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6d3ce5191f24d814e5dab1262a489b13 = $(`<div id="html_6d3ce5191f24d814e5dab1262a489b13" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Mini Dpto - a 1 Cuadra de Cayetano Heredia</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,100</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 45 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-ingenieria-san-martin-de-porres-1-dormitorio-59408400" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_82f02d218e9cc42d1c81b8c26278f051.setContent(html_6d3ce5191f24d814e5dab1262a489b13);
+            
+        
+
+        circle_marker_cc7800a3d13b5365b9e703f6b21e39ce.bindPopup(popup_82f02d218e9cc42d1c81b8c26278f051)
+        ;
+
+        
+    
+    
+            var circle_marker_c8332fdffb81879405b54b29be96282d = L.circleMarker(
+                [-11.9749093, -77.091113],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_58310a762e298ba589cce1ace5e4677c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2b6a9ddb2d6f3cb7fa57b6ed692d9575 = $(`<div id="html_2b6a9ddb2d6f3cb7fa57b6ed692d9575" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">En Alquiler Acogedor Departamento en San Martín de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,550</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 98 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150748154" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_58310a762e298ba589cce1ace5e4677c.setContent(html_2b6a9ddb2d6f3cb7fa57b6ed692d9575);
+            
+        
+
+        circle_marker_c8332fdffb81879405b54b29be96282d.bindPopup(popup_58310a762e298ba589cce1ace5e4677c)
+        ;
+
+        
+    
+    
+            var circle_marker_6fd41fd099cdeb63f4f9e0787ce26df0 = L.circleMarker(
+                [-11.9800624077882, -77.09065282065428],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_ac05b124e2fe67faf73bb0fb95fb610d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_05b922dcf1cea838d2e7111d33959bff = $(`<div id="html_05b922dcf1cea838d2e7111d33959bff" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler 3 Dorm., 1 Habitación Chica, 2 Baños, Tercer Piso</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,499</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 110 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-4-dormitorios-150481135" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_ac05b124e2fe67faf73bb0fb95fb610d.setContent(html_05b922dcf1cea838d2e7111d33959bff);
+            
+        
+
+        circle_marker_6fd41fd099cdeb63f4f9e0787ce26df0.bindPopup(popup_ac05b124e2fe67faf73bb0fb95fb610d)
+        ;
+
+        
+    
+    
+            var circle_marker_0b105977f1f90c380047e0b0f8bea725 = L.circleMarker(
+                [-12.0278327, -77.089423],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_8770a99d4b6cf094b5f29c672cbe2731 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5247282bf9d3bef231c46c1616f7fe2b = $(`<div id="html_5247282bf9d3bef231c46c1616f7fe2b" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Acogedor Departamento/3er Piso/vista Interna/9.9.7.8.7.7.6.1.1</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 800</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 40 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-146905462" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_8770a99d4b6cf094b5f29c672cbe2731.setContent(html_5247282bf9d3bef231c46c1616f7fe2b);
+            
+        
+
+        circle_marker_0b105977f1f90c380047e0b0f8bea725.bindPopup(popup_8770a99d4b6cf094b5f29c672cbe2731)
+        ;
+
+        
+    
+    
+            var circle_marker_101053973423e67f548a121f40a5ff3b = L.circleMarker(
+                [-12.0130848, -77.0773607],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_0ad04f36dd0efb1bdeece0a041df4d1c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e7fe1bc9e3e023ce8431c5e829620f3b = $(`<div id="html_e7fe1bc9e3e023ce8431c5e829620f3b" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler Departamento de 90 m&amp;sup2; en 1er. Piso en San Martin de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,400</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 90 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-la-union-san-martin-de-porres-3-dormitorios-150492521" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_0ad04f36dd0efb1bdeece0a041df4d1c.setContent(html_e7fe1bc9e3e023ce8431c5e829620f3b);
+            
+        
+
+        circle_marker_101053973423e67f548a121f40a5ff3b.bindPopup(popup_0ad04f36dd0efb1bdeece0a041df4d1c)
+        ;
+
+        
+    
+    
+            var circle_marker_e49110b80a22395f0aa2da125422ae61 = L.circleMarker(
+                [-11.9867607, -77.0898266],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_28ed6b4910576bc89613fca4042ed2bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a66a681842e6f560a4cf3d1ad71954bf = $(`<div id="html_a66a681842e6f560a4cf3d1ad71954bf" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Departamento 90 m&amp;sup2; en S. M. p</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 950</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 90 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150589773" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_28ed6b4910576bc89613fca4042ed2bf.setContent(html_a66a681842e6f560a4cf3d1ad71954bf);
+            
+        
+
+        circle_marker_e49110b80a22395f0aa2da125422ae61.bindPopup(popup_28ed6b4910576bc89613fca4042ed2bf)
+        ;
+
+        
+    
+    
+            var circle_marker_fd6fdbab59ec47eb8dd3edd1b40a6129 = L.circleMarker(
+                [-12.0297017, -77.052165],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_17891cb238a8c41010623c85dff38c23 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4492ae0c84cfb476dd113f1875cdef83 = $(`<div id="html_4492ae0c84cfb476dd113f1875cdef83" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Departamento en San Martín de Porres | Alt Uni | Vivienda U Oficina | 80 m&amp;sup2;</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 80 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150424927" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_17891cb238a8c41010623c85dff38c23.setContent(html_4492ae0c84cfb476dd113f1875cdef83);
+            
+        
+
+        circle_marker_fd6fdbab59ec47eb8dd3edd1b40a6129.bindPopup(popup_17891cb238a8c41010623c85dff38c23)
+        ;
+
+        
+    
+    
+            var circle_marker_f017cc4ef199072e4ff476ca6f626851 = L.circleMarker(
+                [-11.9902394, -77.00073139999999],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_c287d824ea2b68a8ea4c0ac23cd8a47b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_67dd60d689017478f112ca80400c6f2a = $(`<div id="html_67dd60d689017478f112ca80400c6f2a" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquilo Amplio Departamento de 120 m&amp;sup2; en San Martín de Porres a S/1300</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 120 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-2-dormitorios-150019227" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_c287d824ea2b68a8ea4c0ac23cd8a47b.setContent(html_67dd60d689017478f112ca80400c6f2a);
+            
+        
+
+        circle_marker_f017cc4ef199072e4ff476ca6f626851.bindPopup(popup_c287d824ea2b68a8ea4c0ac23cd8a47b)
+        ;
+
+        
+    
+    
+            var circle_marker_917b554e6a8d2a665161774f544caa2e = L.circleMarker(
+                [-11.996459898000236, -77.10795632110137],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_3f33ea7b534526df07695aca74d3f8aa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fe345e93fea577d0053ceac45a6e8094 = $(`<div id="html_fe345e93fea577d0053ceac45a6e8094" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Alquiler de Hermoso Departamento en San Martín de Porres</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,300</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 112 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-149075915" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_3f33ea7b534526df07695aca74d3f8aa.setContent(html_fe345e93fea577d0053ceac45a6e8094);
+            
+        
+
+        circle_marker_917b554e6a8d2a665161774f544caa2e.bindPopup(popup_3f33ea7b534526df07695aca74d3f8aa)
+        ;
+
+        
+    
+    
+            var circle_marker_a4c1b179bb570c7cb9e0c0632bd5df35 = L.circleMarker(
+                [-11.97811435116034, -77.09734433278808],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_479bd01eb80f6db1668b3a20cfe9939d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2c8196359ddf743f5e230791c49df648 = $(`<div id="html_2c8196359ddf743f5e230791c49df648" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Aqluiler 3 Dorm., 2 Baños, Canta con Alisos</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 1,090</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 90 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-san-martin-de-porres-lima-3-dormitorios-150556216" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_479bd01eb80f6db1668b3a20cfe9939d.setContent(html_2c8196359ddf743f5e230791c49df648);
+            
+        
+
+        circle_marker_a4c1b179bb570c7cb9e0c0632bd5df35.bindPopup(popup_479bd01eb80f6db1668b3a20cfe9939d)
+        ;
+
+        
+    
+    
+            var circle_marker_3306f317fcc95f41065dbaa525b272a9 = L.circleMarker(
+                [-12.0201414, -77.0713316],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_0a783b2ba9ef0811a37fb527d214792a);
+        
+    
+        var popup_dbc75fa5da2a81a712b77c72262abc1e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a678ad2dfb808a127efd1ed5012374bf = $(`<div id="html_a678ad2dfb808a127efd1ed5012374bf" style="width: 100.0%; height: 100.0%;">     <div style="width: 260px; font-family: Arial, sans-serif;">         <h4 style="margin-bottom: 5px; color: #2c3e50; font-size: 14px;">Se Alquila Departamento Para Almacen Y/o Oficina - San Martin de Porres Cerca Al Aeropuerto.</h4>         <hr style="margin: 5px 0;">         <p style="margin: 3px 0; font-size: 12px;"><b>Precio:</b> S/ 2,500</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Área:</b> 180 m²</p>         <p style="margin: 3px 0; font-size: 12px;"><b>Distrito:</b> San Martín de Porres</p>         <p style="margin: 3px 0; font-size: 12px;"><a href="https://urbania.pe/inmueble/clasificado/alclapin-alquiler-de-departamento-en-virgen-del-carmen-san-martin-de-porres-2-dormitorios-150493066" target="_blank" rel="noopener" style="color: #3498db;">Ver anuncio original en Urbania</a></p>     </div>     </div>`)[0];
+                popup_dbc75fa5da2a81a712b77c72262abc1e.setContent(html_a678ad2dfb808a127efd1ed5012374bf);
+            
+        
+
+        circle_marker_3306f317fcc95f41065dbaa525b272a9.bindPopup(popup_dbc75fa5da2a81a712b77c72262abc1e)
+        ;
+
+        
+    
+    
+            marker_cluster_0a783b2ba9ef0811a37fb527d214792a.addTo(map_9443c8509946d82b787f9f4d208b4609);
+        
+    
+            var layer_control_4f600a25e4def21901944c0285aee5f1_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_12b33597466f057b4ec7304e6785a1c6,
+                },
+                overlays :  {
+                    "Departamentos" : marker_cluster_0a783b2ba9ef0811a37fb527d214792a,
+                },
+            };
+            let layer_control_4f600a25e4def21901944c0285aee5f1 = L.control.layers(
+                layer_control_4f600a25e4def21901944c0285aee5f1_layers.base_layers,
+                layer_control_4f600a25e4def21901944c0285aee5f1_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_9443c8509946d82b787f9f4d208b4609);
+
+        
+    
+            map_9443c8509946d82b787f9f4d208b4609.fitBounds(
+                [[-12.0343059, -77.2090579], [-11.4965921, -77.00073139999999]],
+                {"maxZoom": 16, "padding": [30, 30]}
+            );
+        
+</script>
+</html>
